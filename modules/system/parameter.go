@@ -3,7 +3,7 @@ package system
 import (
 	"github.com/hyperledger/fabric/common/fabhttp"
 	"github.com/hyperledger/fabric/core/operations"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/hyperledger/fabric/explore/pkg/comm"
 )
 
 var (
